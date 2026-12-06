@@ -128,6 +128,11 @@
     "cfx": 1186023,
     "versions": [
       {
+        "version": "1.0.3",
+        "date": "2026-12-06",
+        "changelog": []
+      },
+      {
         "version": "1.0.2",
         "date": "2026-11-25",
         "changelog": []
@@ -279,6 +284,16 @@
       }
     ]
   },
+  "alterion_core": {
+    "cfx": 1206051,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-06",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_crystalball": {
     "cfx": 1185330,
     "versions": [
@@ -345,6 +360,16 @@
       {
         "version": "1.0.1",
         "date": "2026-10-30",
+        "changelog": []
+      }
+    ]
+  },
+  "alterion_ferriswheel": {
+    "cfx": 1206052,
+    "versions": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-06",
         "changelog": []
       }
     ]
@@ -1089,6 +1114,26 @@
       }
     ]
   },
+  "alterion_rt_card": {
+    "cfx": 1206055,
+    "versions": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-06",
+        "changelog": []
+      }
+    ]
+  },
+  "alterion_rt_poster": {
+    "cfx": 1206056,
+    "versions": [
+      {
+        "version": "1.0.6",
+        "date": "2026-12-06",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_secretdoors": {
     "cfx": 1185128,
     "versions": [
@@ -1168,6 +1213,11 @@
     "cfx": 1164042,
     "versions": [
       {
+        "version": "1.0.6",
+        "date": "2026-12-06",
+        "changelog": []
+      },
+      {
         "version": "1.0.5",
         "date": "2026-11-25",
         "changelog": []
@@ -1235,6 +1285,16 @@
       {
         "version": "1.0.2",
         "date": "2026-11-16",
+        "changelog": []
+      }
+    ]
+  },
+  "alterion_test_track": {
+    "cfx": 1206058,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-06",
         "changelog": []
       }
     ]
