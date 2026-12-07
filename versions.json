@@ -168,6 +168,11 @@
     "cfx": 1185329,
     "versions": [
       {
+        "version": "1.0.4",
+        "date": "2026-12-07",
+        "changelog": []
+      },
+      {
         "version": "1.0.3",
         "date": "2026-11-25",
         "changelog": []
@@ -807,6 +812,11 @@
   "alterion_native_headdress": {
     "cfx": 1193522,
     "versions": [
+      {
+        "version": "1.3.4",
+        "date": "2026-12-07",
+        "changelog": []
+      },
       {
         "version": "1.3.3",
         "date": "2026-11-25",
