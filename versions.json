@@ -3,6 +3,11 @@
     "cfx": 1185120,
     "versions": [
       {
+        "version": "1.0.7",
+        "date": "2026-12-22",
+        "changelog": []
+      },
+      {
         "version": "1.0.6",
         "date": "2026-12-21",
         "changelog": []
@@ -45,6 +50,16 @@
       {
         "version": "1.0.1",
         "date": "2026-11-16",
+        "changelog": []
+      }
+    ]
+  },
+  "alterion_balloon": {
+    "cfx": 1227469,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-22",
         "changelog": []
       }
     ]
@@ -92,6 +107,11 @@
   "alterion_bath": {
     "cfx": 1164033,
     "versions": [
+      {
+        "version": "1.0.5",
+        "date": "2026-12-22",
+        "changelog": []
+      },
       {
         "version": "1.0.4",
         "date": "2026-12-21",
@@ -782,6 +802,11 @@
   "alterion_libs": {
     "cfx": 1054941,
     "versions": [
+      {
+        "version": "2.2.4",
+        "date": "2026-12-22",
+        "changelog": []
+      },
       {
         "version": "2.2.3",
         "date": "2026-12-21",
@@ -1588,6 +1613,11 @@
     "cfx": 1224609,
     "versions": [
       {
+        "version": "1.0.8",
+        "date": "2026-12-22",
+        "changelog": []
+      },
+      {
         "version": "1.0.7",
         "date": "2026-12-21",
         "changelog": []
@@ -1742,6 +1772,11 @@
   "alterion_stable": {
     "cfx": 1217020,
     "versions": [
+      {
+        "version": "1.1.3",
+        "date": "2026-12-22",
+        "changelog": []
+      },
       {
         "version": "1.1.2",
         "date": "2026-12-21",
