@@ -58,6 +58,11 @@
     "cfx": 1227469,
     "versions": [
       {
+        "version": "1.0.2",
+        "date": "2026-12-23",
+        "changelog": []
+      },
+      {
         "version": "1.0.1",
         "date": "2026-12-22",
         "changelog": []
@@ -484,6 +489,16 @@
       }
     ]
   },
+  "alterion_domino": {
+    "cfx": 1228754,
+    "versions": [
+      {
+        "version": "1.0.9",
+        "date": "2026-12-23",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_donjulio": {
     "cfx": 1164036,
     "versions": [
@@ -525,6 +540,16 @@
       {
         "version": "1.0.1",
         "date": "2026-12-06",
+        "changelog": []
+      }
+    ]
+  },
+  "alterion_fff": {
+    "cfx": 1228755,
+    "versions": [
+      {
+        "version": "1.1.4",
+        "date": "2026-12-23",
         "changelog": []
       }
     ]
@@ -2054,9 +2079,24 @@
       }
     ]
   },
+  "alterion_worldmap": {
+    "cfx": 1228756,
+    "versions": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-23",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_xmas": {
     "cfx": 1226071,
     "versions": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-23",
+        "changelog": []
+      },
       {
         "version": "1.0.2",
         "date": "2026-12-21",
