@@ -2153,6 +2153,11 @@
     "cfx": 1228756,
     "versions": [
       {
+        "version": "1.0.3",
+        "date": "2026-12-26",
+        "changelog": []
+      },
+      {
         "version": "1.0.2",
         "date": "2026-12-26",
         "changelog": []
