@@ -54,6 +54,16 @@
       }
     ]
   },
+  "alterion_arsenal": {
+    "cfx": 1233655,
+    "versions": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-26",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_balloon": {
     "cfx": 1227469,
     "versions": [
@@ -422,6 +432,11 @@
   "alterion_core": {
     "cfx": 1206051,
     "versions": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-26",
+        "changelog": []
+      },
       {
         "version": "1.0.2",
         "date": "2026-12-21",
@@ -833,6 +848,11 @@
     "cfx": 1054941,
     "versions": [
       {
+        "version": "2.2.5",
+        "date": "2026-12-26",
+        "changelog": []
+      },
+      {
         "version": "2.2.4",
         "date": "2026-12-22",
         "changelog": []
@@ -1042,6 +1062,11 @@
   "alterion_metabolism": {
     "cfx": 1164001,
     "versions": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-26",
+        "changelog": []
+      },
       {
         "version": "1.0.9",
         "date": "2026-12-21",
@@ -1353,6 +1378,11 @@
     "cfx": 1185127,
     "versions": [
       {
+        "version": "1.0.7",
+        "date": "2026-12-26",
+        "changelog": []
+      },
+      {
         "version": "1.0.6",
         "date": "2026-12-21",
         "changelog": []
@@ -1509,6 +1539,16 @@
       }
     ]
   },
+  "alterion_railroad": {
+    "cfx": 1233665,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-26",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_rcboat": {
     "cfx": 1191589,
     "versions": [
@@ -1559,6 +1599,16 @@
       }
     ]
   },
+  "alterion_rollercoaster": {
+    "cfx": 1233666,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-26",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_rt_card": {
     "cfx": 1206055,
     "versions": [
@@ -1592,6 +1642,11 @@
   "alterion_rt_painting": {
     "cfx": 1226070,
     "versions": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-26",
+        "changelog": []
+      },
       {
         "version": "1.0.2",
         "date": "2026-12-21",
@@ -1748,6 +1803,11 @@
     "cfx": 1164042,
     "versions": [
       {
+        "version": "1.1.0",
+        "date": "2026-12-26",
+        "changelog": []
+      },
+      {
         "version": "1.0.9",
         "date": "2026-12-21",
         "changelog": []
@@ -1802,6 +1862,11 @@
   "alterion_stable": {
     "cfx": 1217020,
     "versions": [
+      {
+        "version": "1.1.4",
+        "date": "2026-12-26",
+        "changelog": []
+      },
       {
         "version": "1.1.3",
         "date": "2026-12-22",
@@ -1917,6 +1982,11 @@
   "alterion_train": {
     "cfx": 1185132,
     "versions": [
+      {
+        "version": "1.0.9",
+        "date": "2026-12-26",
+        "changelog": []
+      },
       {
         "version": "1.0.8",
         "date": "2026-12-21",
@@ -2082,6 +2152,11 @@
   "alterion_worldmap": {
     "cfx": 1228756,
     "versions": [
+      {
+        "version": "1.0.2",
+        "date": "2026-12-26",
+        "changelog": []
+      },
       {
         "version": "1.0.1",
         "date": "2026-12-23",
