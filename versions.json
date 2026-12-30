@@ -3,6 +3,11 @@
     "cfx": 1185120,
     "versions": [
       {
+        "version": "1.0.8",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.7",
         "date": "2026-12-22",
         "changelog": []
@@ -68,6 +73,11 @@
     "cfx": 1227469,
     "versions": [
       {
+        "version": "1.0.3",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.2",
         "date": "2026-12-23",
         "changelog": []
@@ -87,6 +97,11 @@
   "alterion_banking": {
     "cfx": 1185121,
     "versions": [
+      {
+        "version": "1.0.9",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.8",
         "date": "2026-12-21",
@@ -303,6 +318,11 @@
     "cfx": 1164034,
     "versions": [
       {
+        "version": "1.0.3",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.2",
         "date": "2026-12-21",
         "changelog": []
@@ -337,6 +357,11 @@
   "alterion_character": {
     "cfx": 1164035,
     "versions": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.9",
         "date": "2026-12-21",
@@ -393,6 +418,11 @@
     "cfx": 1191584,
     "versions": [
       {
+        "version": "1.1.1",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.1.0",
         "date": "2026-12-21",
         "changelog": []
@@ -432,6 +462,11 @@
   "alterion_core": {
     "cfx": 1206051,
     "versions": [
+      {
+        "version": "1.0.4",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.3",
         "date": "2026-12-26",
@@ -518,6 +553,11 @@
     "cfx": 1164036,
     "versions": [
       {
+        "version": "1.0.6",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.5",
         "date": "2026-12-21",
         "changelog": []
@@ -573,6 +613,11 @@
     "cfx": 1191585,
     "versions": [
       {
+        "version": "1.0.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.6",
         "date": "2026-12-21",
         "changelog": []
@@ -592,6 +637,11 @@
   "alterion_fishing": {
     "cfx": 1164037,
     "versions": [
+      {
+        "version": "1.0.5",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.4",
         "date": "2026-12-21",
@@ -622,6 +672,11 @@
   "alterion_flags": {
     "cfx": 1164019,
     "versions": [
+      {
+        "version": "1.1.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.1.6",
         "date": "2026-12-21",
@@ -657,6 +712,11 @@
   "alterion_fort_riggs_overhaul": {
     "cfx": 1185332,
     "versions": [
+      {
+        "version": "1.0.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.6",
         "date": "2026-12-21",
@@ -723,6 +783,11 @@
     "cfx": 1191586,
     "versions": [
       {
+        "version": "1.0.4",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.3",
         "date": "2026-12-21",
         "changelog": []
@@ -742,6 +807,11 @@
   "alterion_inventory": {
     "cfx": 1190189,
     "versions": [
+      {
+        "version": "1.0.9",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.8",
         "date": "2026-12-21",
@@ -783,6 +853,11 @@
     "cfx": 1054998,
     "versions": [
       {
+        "version": "1.0.4",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.3",
         "date": "2026-12-21",
         "changelog": []
@@ -823,6 +898,11 @@
     "cfx": 1164038,
     "versions": [
       {
+        "version": "1.0.4",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.3",
         "date": "2026-12-21",
         "changelog": []
@@ -847,6 +927,11 @@
   "alterion_libs": {
     "cfx": 1054941,
     "versions": [
+      {
+        "version": "2.2.6",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "2.2.5",
         "date": "2026-12-26",
@@ -928,6 +1013,11 @@
     "cfx": 1055000,
     "versions": [
       {
+        "version": "1.0.8",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.7",
         "date": "2026-12-21",
         "changelog": []
@@ -1003,6 +1093,11 @@
     "cfx": 1185124,
     "versions": [
       {
+        "version": "1.0.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.6",
         "date": "2026-12-21",
         "changelog": []
@@ -1033,6 +1128,11 @@
     "cfx": 1185125,
     "versions": [
       {
+        "version": "1.0.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.6",
         "date": "2026-12-21",
         "changelog": []
@@ -1062,6 +1162,11 @@
   "alterion_metabolism": {
     "cfx": 1164001,
     "versions": [
+      {
+        "version": "1.1.1",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.1.0",
         "date": "2026-12-26",
@@ -1378,6 +1483,11 @@
     "cfx": 1185127,
     "versions": [
       {
+        "version": "1.0.8",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.7",
         "date": "2026-12-26",
         "changelog": []
@@ -1412,6 +1522,11 @@
   "alterion_phonograph": {
     "cfx": 1191588,
     "versions": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.9",
         "date": "2026-12-21",
@@ -1457,6 +1572,11 @@
   "alterion_player_underwear": {
     "cfx": 1164040,
     "versions": [
+      {
+        "version": "1.2.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.2.6",
         "date": "2026-12-21",
@@ -1543,6 +1663,11 @@
     "cfx": 1233665,
     "versions": [
       {
+        "version": "1.0.2",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.1",
         "date": "2026-12-26",
         "changelog": []
@@ -1583,6 +1708,11 @@
     "cfx": 1185340,
     "versions": [
       {
+        "version": "1.0.5",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.4",
         "date": "2026-12-21",
         "changelog": []
@@ -1608,6 +1738,11 @@
     "cfx": 1233666,
     "versions": [
       {
+        "version": "1.0.1",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.0",
         "date": "2026-12-26",
         "changelog": []
@@ -1617,6 +1752,11 @@
   "alterion_rt_card": {
     "cfx": 1206055,
     "versions": [
+      {
+        "version": "1.0.6",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.5",
         "date": "2026-12-21",
@@ -1638,6 +1778,11 @@
     "cfx": 1226069,
     "versions": [
       {
+        "version": "1.0.8",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.7",
         "date": "2026-12-21",
         "changelog": []
@@ -1647,6 +1792,11 @@
   "alterion_rt_painting": {
     "cfx": 1226070,
     "versions": [
+      {
+        "version": "1.0.4",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.3",
         "date": "2026-12-26",
@@ -1662,6 +1812,11 @@
   "alterion_rt_poster": {
     "cfx": 1206056,
     "versions": [
+      {
+        "version": "1.0.9",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.8",
         "date": "2026-12-21",
@@ -1703,6 +1858,11 @@
     "cfx": 1224609,
     "versions": [
       {
+        "version": "1.0.9",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.8",
         "date": "2026-12-22",
         "changelog": []
@@ -1722,6 +1882,11 @@
   "alterion_sledges": {
     "cfx": 1191590,
     "versions": [
+      {
+        "version": "1.0.8",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.7",
         "date": "2026-12-21",
@@ -1747,6 +1912,11 @@
   "alterion_slotmachine": {
     "cfx": 1191591,
     "versions": [
+      {
+        "version": "1.0.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.6",
         "date": "2026-12-21",
@@ -1783,6 +1953,11 @@
     "cfx": 1185129,
     "versions": [
       {
+        "version": "1.0.5",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.4",
         "date": "2026-12-21",
         "changelog": []
@@ -1807,6 +1982,11 @@
   "alterion_society": {
     "cfx": 1164042,
     "versions": [
+      {
+        "version": "1.1.1",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.1.0",
         "date": "2026-12-26",
@@ -1868,6 +2048,11 @@
     "cfx": 1217020,
     "versions": [
       {
+        "version": "1.1.5",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.1.4",
         "date": "2026-12-26",
         "changelog": []
@@ -1904,9 +2089,24 @@
       }
     ]
   },
+  "alterion_tattoo": {
+    "cfx": 1241725,
+    "versions": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-30",
+        "changelog": []
+      }
+    ]
+  },
   "alterion_telegram": {
     "cfx": 1185130,
     "versions": [
+      {
+        "version": "1.0.8",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.7",
         "date": "2026-12-21",
@@ -1988,6 +2188,11 @@
     "cfx": 1185132,
     "versions": [
       {
+        "version": "1.1.0",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.9",
         "date": "2026-12-26",
         "changelog": []
@@ -2033,6 +2238,11 @@
     "cfx": 1185343,
     "versions": [
       {
+        "version": "1.0.4",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.3",
         "date": "2026-12-21",
         "changelog": []
@@ -2073,6 +2283,11 @@
     "cfx": 1185346,
     "versions": [
       {
+        "version": "1.0.5",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.4",
         "date": "2026-12-21",
         "changelog": []
@@ -2097,6 +2312,11 @@
   "alterion_weapons": {
     "cfx": 1185133,
     "versions": [
+      {
+        "version": "1.0.6",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.5",
         "date": "2026-12-21",
@@ -2127,6 +2347,11 @@
   "alterion_window_rock": {
     "cfx": 1164044,
     "versions": [
+      {
+        "version": "1.0.5",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.4",
         "date": "2026-12-21",
