@@ -613,6 +613,11 @@
     "cfx": 1191585,
     "versions": [
       {
+        "version": "1.0.9",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.8",
         "date": "2026-12-30",
         "changelog": []
@@ -2097,6 +2102,11 @@
   "alterion_tattoo": {
     "cfx": 1241725,
     "versions": [
+      {
+        "version": "1.0.7",
+        "date": "2026-12-30",
+        "changelog": []
+      },
       {
         "version": "1.0.6",
         "date": "2026-12-30",
