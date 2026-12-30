@@ -2098,6 +2098,11 @@
     "cfx": 1241725,
     "versions": [
       {
+        "version": "1.0.6",
+        "date": "2026-12-30",
+        "changelog": []
+      },
+      {
         "version": "1.0.5",
         "date": "2026-12-30",
         "changelog": []
